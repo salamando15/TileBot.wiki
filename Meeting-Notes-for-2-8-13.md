@@ -5,11 +5,11 @@ As of now we still need to add the the infrastructure layer and begin the new pa
 # Things to Do
 * Complete parts matrix from last semester
 * Add infrastructure layer
-* * complete the setup.py library  for TileBot
-* * 
+ * complete the setup.py library  for TileBot
+ * 
 * Add tasks to be done for "New parts Assignment"
-* * **Due Date Feb 27 at Midnight**
-* * add tasks ass issue to the project board
+ * **Due Date Feb 27 at Midnight**
+* * add tasks as issues to the project board
 
 
 
